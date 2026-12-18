@@ -59,6 +59,19 @@ export function CaseStudy() {
                 )}
               </Reveal>
             ))}
+            {project.gallery && (
+              <Reveal className="case__section">
+                <h2>Screenshots</h2>
+                <div className={`gallery gallery--${project.gallery.layout}`}>
+                  {project.gallery.images.map((img) => (
+                    <a key={img.src} className="gallery__item" href={img.src} target="_blank" rel="noopener">
+                      <img src={img.src} alt={img.alt} loading="lazy" />
+                      <span className="gallery__caption">{img.alt}</span>
+                    </a>
+                  ))}
+                </div>
+              </Reveal>
+            )}
           </article>
 
           <aside className="case__aside">
