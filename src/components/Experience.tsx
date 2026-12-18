@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
 import { motion, useInView } from 'framer-motion';
 import { FaXmark } from 'react-icons/fa6';
-import { certificates, timeline, type Certificate } from '../data/experience';
+import { allCertificatesUrl, certificates, timeline, type Certificate } from '../data/experience';
 import { Reveal } from './Reveal';
 import { SectionHeader } from './SectionHeader';
 
@@ -80,6 +80,11 @@ export function Experience() {
                 </button>
               </Reveal>
             ))}
+          </div>
+          <div className="certs__more">
+            <a className="btn btn--ghost" href={allCertificatesUrl} target="_blank" rel="noopener">
+              View all certificates on GitHub
+            </a>
           </div>
         </div>
       </div>
