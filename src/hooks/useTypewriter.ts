@@ -6,11 +6,6 @@ export function useTypewriter(words: string[], typeMs = 90, deleteMs = 45, holdM
   const [deleting, setDeleting] = useState(false);
 
   useEffect(() => {
-    const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    if (reduce) {
-      setText(words[0]);
-      return;
-    }
     const word = words[index % words.length];
     let delay = deleting ? deleteMs : typeMs;
     if (!deleting && text === word) delay = holdMs;
