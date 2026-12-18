@@ -9,7 +9,6 @@ Personal portfolio of Rashmi Rathnayaka, full-stack developer and Software Engin
 - React 19 + TypeScript, built with Vite
 - React Router — a case study page for every project (`/projects/:slug`)
 - Framer Motion — subtle, reduced-motion-aware scroll animations
-- Light / dark theme with the choice saved in `localStorage`
 - Plain CSS with custom properties (no UI framework)
 - Deployed on Netlify (`netlify.toml` sets the build and the SPA fallback)
 
@@ -21,7 +20,7 @@ src/
 ├─ pages/        # Home, CaseStudy, NotFound
 ├─ data/         # profile, skills, projects, experience — all site content lives here
 ├─ hooks/        # useTheme, useTypewriter
-└─ styles/       # global.css (theme variables + layout)
+└─ styles/       # global.css (colour variables + layout)
 public/          # Profile photo, CV, certificates, favicon
 ```
 
