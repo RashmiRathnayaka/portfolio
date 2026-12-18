@@ -16,7 +16,7 @@ export const timeline: TimelineItem[] = [
     kind: 'work',
   },
   {
-    date: '2023 – Present',
+    date: '2023 – 2027 (expected)',
     title: 'BSc (Hons) in Information Technology',
     place: 'Sri Lanka Institute of Information Technology',
     description:
@@ -48,7 +48,16 @@ export type Certificate = {
   image: string;
 };
 
+export const allCertificatesUrl = 'https://github.com/RashmiRathnayaka/My-Certificates';
+
 export const certificates: Certificate[] = [
+  {
+    title: 'AWS Academy Graduate – Cloud Foundations',
+    issuer: 'Amazon Web Services',
+    date: 'September 2026',
+    logo: 'https://raw.githubusercontent.com/RashmiRathnayaka/My-Certificates/main/certificates/aws-academy-graduate-cloud-foundations-training-bad.png',
+    image: 'https://raw.githubusercontent.com/RashmiRathnayaka/My-Certificates/main/certificates/AWS_Academy_Graduate___Cloud_Foundations___Training_Badge_Badge20260922-20-xzosrc_page-0001.jpg',
+  },
   {
     title: 'MongoDB Node.js Developer Path',
     issuer: 'MongoDB',
