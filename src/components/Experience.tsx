@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
-import { motion, useInView, useReducedMotion } from 'framer-motion';
+import { motion, useInView } from 'framer-motion';
 import { FaXmark } from 'react-icons/fa6';
 import { certificates, timeline, type Certificate } from '../data/experience';
 import { Reveal } from './Reveal';
@@ -8,7 +8,6 @@ import { SectionHeader } from './SectionHeader';
 export function Experience() {
   const [open, setOpen] = useState<Certificate | null>(null);
   const closeRef = useRef<HTMLButtonElement>(null);
-  const reduce = useReducedMotion();
   const listRef = useRef<HTMLOListElement>(null);
   const listInView = useInView(listRef, { once: true, margin: '-80px' });
 
@@ -32,22 +31,22 @@ export function Experience() {
           <motion.span
             className="timeline__line"
             aria-hidden="true"
-            initial={reduce ? false : { scaleY: 0 }}
-            animate={listInView || reduce ? { scaleY: 1 } : { scaleY: 0 }}
+            initial={{ scaleY: 0, opacity: 0 }}
+            animate={listInView ? { scaleY: 1, opacity: 1 } : { scaleY: 0, opacity: 0 }}
             transition={{ duration: 0.4 + timeline.length * 0.35, ease: 'easeInOut' }}
           />
           {timeline.map((t) => (
             <motion.li
               key={t.title}
               className="timeline__item"
-              initial={reduce ? false : 'hidden'}
+              initial="hidden"
               whileInView="shown"
               viewport={{ once: true, margin: '-50px' }}
             >
               <motion.span
                 className="timeline__dot"
                 aria-hidden="true"
-                variants={{ hidden: { scale: 0 }, shown: { scale: 1 } }}
+                variants={{ hidden: { scale: 0, opacity: 0 }, shown: { scale: 1, opacity: 1 } }}
                 transition={{ type: 'spring', stiffness: 320, damping: 16, delay: 0.15 }}
               />
               <motion.div
