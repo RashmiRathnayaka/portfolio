@@ -4,13 +4,11 @@ import { Route, Routes } from 'react-router-dom';
 import { FaArrowUp } from 'react-icons/fa6';
 import { Footer } from './components/Footer';
 import { Navbar } from './components/Navbar';
-import { useTheme } from './hooks/useTheme';
 import { CaseStudy } from './pages/CaseStudy';
 import { Home } from './pages/Home';
 import { NotFound } from './pages/NotFound';
 
 export default function App() {
-  const { theme, toggle } = useTheme();
   const [showTop, setShowTop] = useState(false);
 
   useEffect(() => {
@@ -25,7 +23,7 @@ export default function App() {
       <a href="#main" className="skip-link">
         Skip to content
       </a>
-      <Navbar theme={theme} onToggleTheme={toggle} />
+      <Navbar />
       <div id="main">
         <Routes>
           <Route path="/" element={<Home />} />
