@@ -20,6 +20,7 @@ export type Project = {
   tech: string[];
   status?: string;
   links: { label: string; url: string }[];
+  gallery?: { layout: 'phone' | 'wide'; images: { src: string; alt: string }[] };
   tree: TreeLine[];
   sections: CaseSection[];
 };
@@ -88,6 +89,19 @@ export const projects: Project[] = [
       'A Sinhala-first plant-care app for Sri Lankan growers, with crop guides, a garden tracker and AI-assisted plant problem analysis that an Agricultural Instructor reviews before it becomes advice.',
     tech: ['React Native', 'Expo', 'Node.js', 'Express', 'MongoDB', 'Claude API'],
     links: [{ label: 'GitHub', url: 'https://github.com/RashmiRathnayaka/Pala-Mithura-Smart-Plant-Growing-Guide' }],
+    gallery: {
+      layout: 'phone',
+      images: [
+        { src: 'https://raw.githubusercontent.com/RashmiRathnayaka/Pala-Mithura-Smart-Plant-Growing-Guide/main/Screenshots./HomePage.jpeg', alt: 'Home screen with crop guides' },
+        { src: 'https://raw.githubusercontent.com/RashmiRathnayaka/Pala-Mithura-Smart-Plant-Growing-Guide/main/Screenshots./PlantPage.jpeg', alt: 'Plant growing guide' },
+        { src: 'https://raw.githubusercontent.com/RashmiRathnayaka/Pala-Mithura-Smart-Plant-Growing-Guide/main/Screenshots./ProblemPage.jpeg', alt: 'Reporting a plant problem with symptoms and a photo' },
+        { src: 'https://raw.githubusercontent.com/RashmiRathnayaka/Pala-Mithura-Smart-Plant-Growing-Guide/main/Screenshots./AI_Answer.jpeg', alt: 'AI-assisted preliminary advice' },
+        { src: 'https://raw.githubusercontent.com/RashmiRathnayaka/Pala-Mithura-Smart-Plant-Growing-Guide/main/Screenshots./InstructorReview.jpeg', alt: 'Agricultural Instructor reviewing an AI suggestion' },
+        { src: 'https://raw.githubusercontent.com/RashmiRathnayaka/Pala-Mithura-Smart-Plant-Growing-Guide/main/Screenshots./MyGarden.jpeg', alt: 'My Garden tracker' },
+        { src: 'https://raw.githubusercontent.com/RashmiRathnayaka/Pala-Mithura-Smart-Plant-Growing-Guide/main/Screenshots./DarkSinhala.jpeg', alt: 'Sinhala interface in dark mode' },
+        { src: 'https://raw.githubusercontent.com/RashmiRathnayaka/Pala-Mithura-Smart-Plant-Growing-Guide/main/Screenshots./AdminDashboard.jpeg', alt: 'Admin dashboard' },
+      ],
+    },
     tree: [
       { prefix: '', name: 'pala-mithura/', kind: 'root' },
       { prefix: '├─ ', name: 'mobile/', note: 'Expo app', kind: 'dir' },
@@ -179,6 +193,17 @@ export const projects: Project[] = [
       'A MERN platform connecting users with household service providers. I built the booking module for users and admins and a hybrid FAQ + Google Gemini chatbot.',
     tech: ['MongoDB', 'Express.js', 'React.js', 'Node.js', 'Gemini API'],
     links: [{ label: 'GitHub', url: 'https://github.com/RashmiRathnayaka/All-in-one-Personal-Assistance-App' }],
+    gallery: {
+      layout: 'wide',
+      images: [
+        { src: 'https://raw.githubusercontent.com/RashmiRathnayaka/All-in-one-Personal-Assistance-App/main/screenshots/booking-1-providers.png', alt: 'Choosing a service provider' },
+        { src: 'https://raw.githubusercontent.com/RashmiRathnayaka/All-in-one-Personal-Assistance-App/main/screenshots/booking-2-form.png', alt: 'Booking form' },
+        { src: 'https://raw.githubusercontent.com/RashmiRathnayaka/All-in-one-Personal-Assistance-App/main/screenshots/booking-3-my-bookings.png', alt: 'My bookings' },
+        { src: 'https://raw.githubusercontent.com/RashmiRathnayaka/All-in-one-Personal-Assistance-App/main/screenshots/chatbot.png', alt: 'FAQ + Gemini chatbot' },
+        { src: 'https://raw.githubusercontent.com/RashmiRathnayaka/All-in-one-Personal-Assistance-App/main/screenshots/admin-overview.png', alt: 'Admin booking overview' },
+        { src: 'https://raw.githubusercontent.com/RashmiRathnayaka/All-in-one-Personal-Assistance-App/main/screenshots/home.png', alt: 'Home page' },
+      ],
+    },
     tree: [
       { prefix: '', name: 'all-in-one-app/', kind: 'root' },
       { prefix: '├─ ', name: 'Frontend/', note: 'React', kind: 'dir' },
@@ -225,6 +250,14 @@ export const projects: Project[] = [
         url: 'https://www.linkedin.com/posts/rashmi-rathnayaka_androiddev-kotlin-androidstudio-activity-7365085117268021248-6dPM',
       },
     ],
+    gallery: {
+      layout: 'phone',
+      images: [
+        { src: 'https://raw.githubusercontent.com/RashmiRathnayaka/Finance_Tracker/master/screenshots/TracklyLogin.png', alt: 'Login screen' },
+        { src: 'https://raw.githubusercontent.com/RashmiRathnayaka/Finance_Tracker/master/screenshots/TracklyHome.png', alt: 'Home dashboard with budget summary' },
+        { src: 'https://raw.githubusercontent.com/RashmiRathnayaka/Finance_Tracker/master/screenshots/TracklyTransactions.png', alt: 'Transactions list' },
+      ],
+    },
     tree: [
       { prefix: '', name: 'finance-tracker/', kind: 'root' },
       { prefix: '├─ ', name: 'app/src/main', note: 'Kotlin', kind: 'dir' },
@@ -257,6 +290,16 @@ export const projects: Project[] = [
       },
       { label: 'GitHub', url: 'https://github.com/RashmiRathnayaka/Portfolio-Design-Figma' },
     ],
+    gallery: {
+      layout: 'wide',
+      images: [
+        { src: 'https://raw.githubusercontent.com/RashmiRathnayaka/Portfolio-Design-Figma/main/home.png', alt: 'Home frame' },
+        { src: 'https://raw.githubusercontent.com/RashmiRathnayaka/Portfolio-Design-Figma/main/about.png', alt: 'About frame' },
+        { src: 'https://raw.githubusercontent.com/RashmiRathnayaka/Portfolio-Design-Figma/main/projects.png', alt: 'Projects frame' },
+        { src: 'https://raw.githubusercontent.com/RashmiRathnayaka/Portfolio-Design-Figma/main/services.png', alt: 'Services frame' },
+        { src: 'https://raw.githubusercontent.com/RashmiRathnayaka/Portfolio-Design-Figma/main/contact.png', alt: 'Contact frame' },
+      ],
+    },
     tree: [
       { prefix: '', name: 'portfolio-design.fig', kind: 'root' },
       { prefix: '├─ ', name: 'Home', note: 'frame', kind: 'file' },
