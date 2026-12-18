@@ -1,14 +1,16 @@
-import { motion, useReducedMotion } from 'framer-motion';
-import { Link } from 'react-router-dom';
+import { motion } from 'framer-motion';
+import { SectionLink } from './SectionLink';
 import { FaArrowRight, FaGithub, FaLinkedinIn, FaWhatsapp } from 'react-icons/fa6';
 import { profile } from '../data/profile';
 import { useTypewriter } from '../hooks/useTypewriter';
 
 export function Hero() {
   const typed = useTypewriter(profile.typewriter);
-  const reduce = useReducedMotion();
-  const fade = (d: number) =>
-    reduce ? {} : { initial: { opacity: 0, y: 14 }, animate: { opacity: 1, y: 0 }, transition: { duration: 0.5, delay: d } };
+  const fade = (d: number) => ({
+    initial: { opacity: 0, y: 14 },
+    animate: { opacity: 1, y: 0 },
+    transition: { duration: 0.5, delay: d },
+  });
 
   return (
     <section className="hero" id="home">
@@ -31,12 +33,12 @@ export function Hero() {
             {profile.heroIntro}
           </motion.p>
           <motion.div className="hero__actions" {...fade(0.25)}>
-            <Link to={{ pathname: '/', hash: '#projects' }} className="btn btn--primary">
+            <SectionLink id="projects" className="btn btn--primary">
               View projects <FaArrowRight aria-hidden="true" />
-            </Link>
-            <Link to={{ pathname: '/', hash: '#contact' }} className="btn btn--ghost">
+            </SectionLink>
+            <SectionLink id="contact" className="btn btn--ghost">
               Get in touch
-            </Link>
+            </SectionLink>
           </motion.div>
           <motion.div className="hero__socials" {...fade(0.3)}>
             <a href={profile.socials.github} target="_blank" rel="noopener" aria-label="GitHub">
