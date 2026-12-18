@@ -1,8 +1,7 @@
 import { useEffect, useState } from 'react';
 import { Link, useLocation } from 'react-router-dom';
-import { FaBars, FaMoon, FaSun, FaXmark } from 'react-icons/fa6';
+import { FaBars, FaXmark } from 'react-icons/fa6';
 import { profile } from '../data/profile';
-import type { Theme } from '../hooks/useTheme';
 import { SectionLink } from './SectionLink';
 
 const sections = [
@@ -13,9 +12,7 @@ const sections = [
   { id: 'contact', label: 'Contact' },
 ];
 
-type Props = { theme: Theme; onToggleTheme: () => void };
-
-export function Navbar({ theme, onToggleTheme }: Props) {
+export function Navbar() {
   const [open, setOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
   const location = useLocation();
@@ -48,14 +45,6 @@ export function Navbar({ theme, onToggleTheme }: Props) {
         </nav>
 
         <div className="nav__actions">
-          <button
-            className="icon-btn"
-            onClick={onToggleTheme}
-            aria-label={theme === 'dark' ? 'Switch to light mode' : 'Switch to dark mode'}
-            title={theme === 'dark' ? 'Light mode' : 'Dark mode'}
-          >
-            {theme === 'dark' ? <FaSun /> : <FaMoon />}
-          </button>
           <button className="icon-btn nav__menu" onClick={() => setOpen((o) => !o)} aria-label="Menu" aria-expanded={open}>
             {open ? <FaXmark /> : <FaBars />}
           </button>
