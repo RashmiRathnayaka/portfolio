@@ -8,7 +8,7 @@ import { Projects } from '../components/Projects';
 import { Skills } from '../components/Skills';
 
 export function Home() {
-  const { hash } = useLocation();
+  const { hash, key } = useLocation();
 
   useEffect(() => {
     document.title = 'Rashmi Rathnayaka – Full-Stack Developer';
@@ -17,7 +17,7 @@ export function Home() {
       document.getElementById(hash.slice(1))?.scrollIntoView({ behavior: 'smooth', block: 'start' });
     }, 50);
     return () => window.clearTimeout(id);
-  }, [hash]);
+  }, [hash, key]);
 
   return (
     <main>
