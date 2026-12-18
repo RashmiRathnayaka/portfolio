@@ -5,7 +5,7 @@ export const profile = {
   email: 'rashmipra02@gmail.com',
   phone: '+94 71 272 0264',
   location: 'Gampaha, Sri Lanka',
-  education: 'BSc (Hons) in IT – SLIIT',
+  education: 'BSc (Hons) in IT – SLIIT (2023 – 2027)',
   cv: '/RASHMI RATHNAYAKA-SE-CV.pdf',
   photo: '/Profile.jpg',
   heroIntro:
@@ -19,10 +19,10 @@ export const profile = {
 };
 
 export const about = {
-  title: 'Software Engineer Intern',
+  title: 'Software Engineer Intern @ Sri Lanka Telecom',
   paragraphs: [
-    "Hi! I'm Rashmi Rathnayaka, an IT undergraduate at SLIIT with a strong foundation in frontend development and a growing passion for full-stack engineering.",
-    'I specialize in building responsive, user-centric web applications using React and Tailwind CSS, with a keen eye for clean architecture and intuitive design. As I transition into software engineering, I bring hands-on experience in developing real-world projects and a drive to write scalable, maintainable code. I thrive in collaborative environments and enjoy solving complex problems with elegant, efficient solutions. Beyond academics, I actively contribute to open-source projects and continuously upskill in areas like backend development, system design, and emerging technologies.',
-    "I'm eager to bring my technical skills, adaptability, and enthusiasm to a team where I can grow, contribute, and make a meaningful impact.",
+    "I'm an IT undergraduate at SLIIT and a Software Engineer Intern at Sri Lanka Telecom, where I work on Public Service Management modules — from business requirements and process flows, through Figma prototypes, to React.js implementation.",
+    'Outside the internship I build full-stack products end to end. Right now that is an Employee Management SaaS: a multi-tenant HR platform with subscription billing, leave approval workflows, GPS attendance and an Expo mobile app, written in TypeScript with Node.js, Prisma and PostgreSQL. Before that I built Pala Mithura, a Sinhala-first plant-care app where an Agricultural Instructor reviews every AI suggestion before farmers see it.',
+    'I care about software that is secure and easy to use: permissions enforced on the server, inputs validated, and tests that catch problems early. I am looking for software engineering and full-stack roles where I can keep learning from a strong team.',
   ],
 };
