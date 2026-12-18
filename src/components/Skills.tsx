@@ -1,11 +1,11 @@
-import { motion, useReducedMotion } from 'framer-motion';
+import { motion, useInView } from 'framer-motion';
+import { useRef } from 'react';
 import { skillGroups, skillLevels, tools } from '../data/skills';
 import { CountUp } from './CountUp';
 import { Reveal } from './Reveal';
 import { SectionHeader } from './SectionHeader';
 
 export function Skills() {
-  const reduce = useReducedMotion();
   return (
     <section className="section" id="skills">
       <div className="container">
@@ -36,7 +36,7 @@ export function Skills() {
               <motion.div
                 className="level"
                 key={s.name}
-                initial={reduce ? false : { opacity: 0, y: 24 }}
+                initial={{ opacity: 0, y: 24 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, margin: '-40px' }}
                 transition={{ duration: 0.6, delay: 0.15 + i * 0.08, ease: 'easeOut' }}
@@ -46,13 +46,7 @@ export function Skills() {
                   <CountUp className="mono-label" to={s.value} suffix="%" delay={0.3 + i * 0.08} />
                 </div>
                 <div className="level__bar" role="progressbar" aria-valuenow={s.value} aria-valuemin={0} aria-valuemax={100} aria-label={s.name}>
-                  <motion.span
-                    initial={reduce ? false : { width: 0 }}
-                    whileInView={{ width: `${s.value}%` }}
-                    viewport={{ once: true, margin: '-40px' }}
-                    transition={{ duration: 1.5, delay: 0.3 + i * 0.08, ease: [0.4, 0, 0.2, 1] }}
-                    style={reduce ? { width: `${s.value}%` } : undefined}
-                  />
+                  <Fill value={s.value} delay={0.3 + i * 0.08} />
                 </div>
               </motion.div>
             ))}
@@ -71,5 +65,20 @@ export function Skills() {
         </Reveal>
       </div>
     </section>
+  );
+}
+
+/** Bar fill uses a CSS transition so it also plays when the OS asks for reduced motion. */
+function Fill({ value, delay }: { value: number; delay: number }) {
+  const ref = useRef<HTMLSpanElement>(null);
+  const inView = useInView(ref, { once: true, margin: '-40px' });
+  return (
+    <span
+      ref={ref}
+      style={{
+        width: inView ? `${value}%` : 0,
+        transition: `width 1.5s cubic-bezier(0.4, 0, 0.2, 1) ${delay}s`,
+      }}
+    />
   );
 }
