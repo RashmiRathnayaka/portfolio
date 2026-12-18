@@ -801,8 +801,9 @@ button {
   position: relative;
 }
 
-.timeline::before {
-  content: '';
+.timeline__line {
+  display: block;
+  transform-origin: top;
   position: absolute;
   left: 11px;
   top: 6px;
@@ -817,8 +818,8 @@ button {
   margin-bottom: 22px;
 }
 
-.timeline__item::before {
-  content: '';
+.timeline__dot {
+  display: block;
   position: absolute;
   left: 4px;
   top: 26px;
