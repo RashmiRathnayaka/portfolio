@@ -1,4 +1,4 @@
-import { Link } from 'react-router-dom';
+import { SectionLink } from './SectionLink';
 import { FaDownload, FaEnvelope, FaGraduationCap, FaLocationDot, FaUser } from 'react-icons/fa6';
 import { about, profile } from '../data/profile';
 import { Reveal } from './Reveal';
@@ -42,9 +42,9 @@ export function About() {
               <a className="btn btn--primary" href={profile.cv} download>
                 <FaDownload aria-hidden="true" /> Download CV
               </a>
-              <Link className="btn btn--ghost" to={{ pathname: '/', hash: '#contact' }}>
+              <SectionLink className="btn btn--ghost" id="contact">
                 Let&apos;s talk
-              </Link>
+              </SectionLink>
             </div>
           </Reveal>
         </div>
