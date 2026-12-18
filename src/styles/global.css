@@ -586,6 +586,65 @@ button {
   word-break: break-word;
 }
 
+/* Case study screenshots */
+.gallery {
+  display: grid;
+  gap: 16px;
+}
+
+.gallery--phone {
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+}
+
+.gallery--wide {
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+}
+
+.gallery__item {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 8px;
+  text-decoration: none;
+  transition: border-color 0.2s, transform 0.2s;
+}
+
+.gallery__item:hover {
+  border-color: var(--line-strong);
+  transform: translateY(-2px);
+}
+
+.gallery__item img {
+  width: 100%;
+  border-radius: 8px;
+  background: var(--code-bg);
+  object-fit: cover;
+  object-position: top;
+}
+
+.gallery--phone .gallery__item img {
+  aspect-ratio: 9 / 19;
+}
+
+.gallery--wide .gallery__item img {
+  aspect-ratio: 16 / 10;
+}
+
+.gallery__caption {
+  font-size: 0.8rem;
+  color: var(--muted);
+  line-height: 1.4;
+  padding: 0 4px 4px;
+}
+
+.certs__more {
+  margin-top: 24px;
+  text-align: center;
+}
+
 /* Skills */
 .levels {
   margin-top: 56px;
@@ -628,7 +687,7 @@ button {
 }
 
 .tools {
-  margin-top: 32px;
+  margin-top: 48px;
   text-align: center;
 }
 
