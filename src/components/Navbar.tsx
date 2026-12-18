@@ -3,6 +3,7 @@ import { Link, useLocation } from 'react-router-dom';
 import { FaBars, FaMoon, FaSun, FaXmark } from 'react-icons/fa6';
 import { profile } from '../data/profile';
 import type { Theme } from '../hooks/useTheme';
+import { SectionLink } from './SectionLink';
 
 const sections = [
   { id: 'about', label: 'About' },
@@ -40,9 +41,9 @@ export function Navbar({ theme, onToggleTheme }: Props) {
 
         <nav className={`nav__links ${open ? 'is-open' : ''}`} aria-label="Main">
           {sections.map((s) => (
-            <Link key={s.id} to={{ pathname: '/', hash: `#${s.id}` }}>
+            <SectionLink key={s.id} id={s.id} onNavigate={() => setOpen(false)}>
               {s.label}
-            </Link>
+            </SectionLink>
           ))}
         </nav>
 
