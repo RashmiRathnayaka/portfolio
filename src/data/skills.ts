@@ -26,17 +26,4 @@ export const skillGroups: SkillGroup[] = [
   },
 ];
 
-export type SkillLevel = { name: string; value: number };
-
-export const skillLevels: SkillLevel[] = [
-  { name: 'HTML5', value: 95 },
-  { name: 'CSS3', value: 90 },
-  { name: 'JavaScript', value: 85 },
-  { name: 'React.js', value: 80 },
-  { name: 'Git / GitHub', value: 85 },
-  { name: 'Figma', value: 70 },
-  { name: 'Kotlin', value: 65 },
-  { name: 'Node.js', value: 65 },
-];
-
 export const tools = ['Git', 'GitHub', 'Jira', 'Docker', 'Postman', 'VS Code', 'Vitest', 'AWS (fundamentals)'];
