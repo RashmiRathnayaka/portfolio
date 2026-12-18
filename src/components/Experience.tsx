@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
+import { motion, useInView, useReducedMotion } from 'framer-motion';
 import { FaXmark } from 'react-icons/fa6';
 import { certificates, timeline, type Certificate } from '../data/experience';
 import { Reveal } from './Reveal';
@@ -7,6 +8,9 @@ import { SectionHeader } from './SectionHeader';
 export function Experience() {
   const [open, setOpen] = useState<Certificate | null>(null);
   const closeRef = useRef<HTMLButtonElement>(null);
+  const reduce = useReducedMotion();
+  const listRef = useRef<HTMLOListElement>(null);
+  const listInView = useInView(listRef, { once: true, margin: '-80px' });
 
   useEffect(() => {
     if (!open) return;
@@ -24,18 +28,41 @@ export function Experience() {
     <section className="section" id="experience">
       <div className="container">
         <SectionHeader tag="journey" title="Experience & education" subtitle="Where I've worked and studied" />
-        <ol className="timeline">
-          {timeline.map((t, i) => (
-            <li key={t.title} className="timeline__item">
-              <Reveal delay={i * 0.05} className="timeline__card">
+        <ol className="timeline" ref={listRef}>
+          <motion.span
+            className="timeline__line"
+            aria-hidden="true"
+            initial={reduce ? false : { scaleY: 0 }}
+            animate={listInView || reduce ? { scaleY: 1 } : { scaleY: 0 }}
+            transition={{ duration: 0.4 + timeline.length * 0.35, ease: 'easeInOut' }}
+          />
+          {timeline.map((t) => (
+            <motion.li
+              key={t.title}
+              className="timeline__item"
+              initial={reduce ? false : 'hidden'}
+              whileInView="shown"
+              viewport={{ once: true, margin: '-50px' }}
+            >
+              <motion.span
+                className="timeline__dot"
+                aria-hidden="true"
+                variants={{ hidden: { scale: 0 }, shown: { scale: 1 } }}
+                transition={{ type: 'spring', stiffness: 320, damping: 16, delay: 0.15 }}
+              />
+              <motion.div
+                className="timeline__card"
+                variants={{ hidden: { opacity: 0, x: -40 }, shown: { opacity: 1, x: 0 } }}
+                transition={{ duration: 0.8, delay: 0.1, ease: [0.25, 0.1, 0.25, 1] }}
+              >
                 <span className="mono-label accent">
                   {t.date} · {t.kind === 'work' ? 'work' : 'education'}
                 </span>
                 <h3>{t.title}</h3>
                 <p className="timeline__place">{t.place}</p>
                 <p className="muted">{t.description}</p>
-              </Reveal>
-            </li>
+              </motion.div>
+            </motion.li>
           ))}
         </ol>
 
@@ -43,7 +70,7 @@ export function Experience() {
           <SectionHeader tag="certificates" title="Certificates" subtitle="Courses and certifications I've completed" />
           <div className="grid-3">
             {certificates.map((c, i) => (
-              <Reveal key={c.title} delay={i * 0.06} className="card cert">
+              <Reveal key={c.title} delay={i * 0.12} className="card cert">
                 <img className="cert__logo" src={c.logo} alt="" loading="lazy" />
                 <h3>{c.title}</h3>
                 <p className="mono-label">
