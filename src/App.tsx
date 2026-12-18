@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'react';
+import { MotionConfig } from 'framer-motion';
 import { Route, Routes } from 'react-router-dom';
 import { FaArrowUp } from 'react-icons/fa6';
 import { Footer } from './components/Footer';
@@ -19,7 +20,8 @@ export default function App() {
   }, []);
 
   return (
-    <>
+    // "user": when the OS asks for reduced motion, slides and scaling are skipped but fades still play
+    <MotionConfig reducedMotion="user">
       <a href="#main" className="skip-link">
         Skip to content
       </a>
@@ -40,6 +42,6 @@ export default function App() {
       >
         <FaArrowUp />
       </button>
-    </>
+    </MotionConfig>
   );
 }
