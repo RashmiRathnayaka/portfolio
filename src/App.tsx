@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react';
 import { MotionConfig } from 'framer-motion';
 import { Route, Routes } from 'react-router-dom';
 import { FaArrowUp } from 'react-icons/fa6';
+import { Ambient } from './components/Ambient';
 import { Footer } from './components/Footer';
 import { Navbar } from './components/Navbar';
 import { CaseStudy } from './pages/CaseStudy';
@@ -23,6 +24,7 @@ export default function App() {
       <a href="#main" className="skip-link">
         Skip to content
       </a>
+      <Ambient />
       <Navbar />
       <div id="main">
         <Routes>
