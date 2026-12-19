@@ -17,10 +17,7 @@ export function About() {
       <div className="container">
         <SectionHeader tag="about" title="Who I am" subtitle="A little about me and how I work" />
         <div className="about">
-          <Reveal className="about__photo">
-            <img src={profile.photo} alt="" loading="lazy" width={680} height={800} />
-          </Reveal>
-          <Reveal className="about__content" delay={0.1}>
+          <Reveal className="about__content">
             <h3>{about.title}</h3>
             {about.paragraphs.map((p) => (
               <p key={p.slice(0, 20)}>{p}</p>

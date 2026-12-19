@@ -22,7 +22,7 @@ export function Footer() {
             </a>
           </div>
           <p className="mono-label">
-            © {new Date().getFullYear()} {profile.name} · built with React + TypeScript
+            © {new Date().getFullYear()} {profile.name}
           </p>
         </div>
       </div>

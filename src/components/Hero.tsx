@@ -14,6 +14,11 @@ export function Hero() {
 
   return (
     <section className="hero" id="home">
+      <div className="aurora" aria-hidden="true">
+        <span className="aurora__blob aurora__blob--1" />
+        <span className="aurora__blob aurora__blob--2" />
+        <span className="aurora__blob aurora__blob--3" />
+      </div>
       <div className="container hero__grid">
         <div className="hero__content">
           <motion.span className="badge" {...fade(0)}>
@@ -23,7 +28,7 @@ export function Hero() {
             Hello, I&apos;m
           </motion.p>
           <motion.h1 className="hero__name" {...fade(0.1)}>
-            {profile.name}
+            <span className="gradient-text">{profile.name}</span>
           </motion.h1>
           <motion.p className="hero__role" {...fade(0.15)} aria-label={profile.role}>
             <span aria-hidden="true">{typed}</span>

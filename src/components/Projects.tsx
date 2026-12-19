@@ -3,6 +3,8 @@ import { Link } from 'react-router-dom';
 import { FaArrowRight } from 'react-icons/fa6';
 import { projects } from '../data/projects';
 import { FolderTree } from './FolderTree';
+import { hasProjectArt, ProjectArt } from './ProjectArt';
+import { TechTag } from '../data/techIcons';
 import { Reveal } from './Reveal';
 import { SectionHeader } from './SectionHeader';
 
@@ -35,9 +37,9 @@ export function Projects() {
         </div>
         <div className="grid-3">
           {list.map((p, i) => (
-            <Reveal key={p.slug} delay={(i % 3) * 0.06} className="project">
+            <Reveal key={p.slug} delay={(i % 3) * 0.06} className={`project project--${p.filters[0]}`}>
               <Link to={`/projects/${p.slug}`} className="project__link" aria-label={`${p.title} case study`}>
-                <FolderTree lines={p.tree} label={p.title} />
+                {hasProjectArt(p.slug) ? <ProjectArt slug={p.slug} /> : <FolderTree lines={p.tree} label={p.title} />}
                 <div className="project__body">
                   <span className="mono-label accent">
                     {p.category}
@@ -47,9 +49,7 @@ export function Projects() {
                   <p className="muted">{p.summary}</p>
                   <div className="tags">
                     {p.tech.slice(0, 5).map((t) => (
-                      <span className="tag" key={t}>
-                        {t}
-                      </span>
+                      <TechTag key={t} name={t} />
                     ))}
                     {p.tech.length > 5 && <span className="tag tag--more">+{p.tech.length - 5}</span>}
                   </div>
