@@ -72,7 +72,7 @@ export function Hero() {
             <pre>
               <span className="k">const</span> rashmi = {'{'}
               {'\n  '}
-              <span className="p">role</span>: <span className="s">"Software Engineer Intern @ SLT"</span>,{'\n  '}
+              <span className="p">role</span>: <span className="s">"Full-Stack Developer"</span>,{'\n  '}
               <span className="p">stack</span>: [<span className="s">"React"</span>, <span className="s">"TypeScript"</span>,{' '}
               <span className="s">"Node.js"</span>, <span className="s">"PostgreSQL"</span>],{'\n  '}
               <span className="p">building</span>: <span className="s">"Multi-tenant HR SaaS"</span>,{'\n  '}
