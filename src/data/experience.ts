@@ -12,7 +12,7 @@ export const timeline: TimelineItem[] = [
     title: 'Software Engineer Intern',
     place: 'Sri Lanka Telecom (SLT) · Colombo',
     description:
-      'Contributing to Public Service Management modules using an MVP-based approach — analysing business requirements, preparing process flow diagrams, designing UI prototypes in Figma and building frontend modules with React.js, working with the team through Jira and GitHub.',
+      'Contributing to Public Service Management modules using an MVP-based approach: analysing business requirements, preparing process flow diagrams, designing UI prototypes in Figma and building frontend modules with React.js, working with the team through Jira and GitHub.',
     kind: 'work',
   },
   {
@@ -59,6 +59,20 @@ export const certificates: Certificate[] = [
     image: 'https://raw.githubusercontent.com/RashmiRathnayaka/My-Certificates/main/certificates/AWS_Academy_Graduate___Cloud_Foundations___Training_Badge_Badge20260922-20-xzosrc_page-0001.jpg',
   },
   {
+    title: 'AWS SimuLearn: Cloud Computing Essentials',
+    issuer: 'AWS Training & Certification',
+    date: 'September 2026',
+    logo: 'https://raw.githubusercontent.com/RashmiRathnayaka/My-Certificates/main/certificates/AWS%20SimuLearn-Cloud%20Computing%20Essentials.jpg',
+    image: 'https://raw.githubusercontent.com/RashmiRathnayaka/My-Certificates/main/certificates/AWS%20SimuLearn-Cloud%20Computing%20Essentials.jpg',
+  },
+  {
+    title: 'OpenAPI Fundamentals',
+    issuer: 'Linux Foundation',
+    date: 'May 2026',
+    logo: '/certificates/the-linux-foundation.webp',
+    image: '/certificates/OpenAPI-certificate.jpg',
+  },
+  {
     title: 'MongoDB Node.js Developer Path',
     issuer: 'MongoDB',
     date: 'January 2026',
@@ -73,10 +87,10 @@ export const certificates: Certificate[] = [
     image: '/certificates/figma-mapping.jpg',
   },
   {
-    title: 'OpenAPI Fundamentals',
-    issuer: 'Linux Foundation',
-    date: 'May 2026',
-    logo: '/certificates/the-linux-foundation.webp',
-    image: '/certificates/OpenAPI-certificate.jpg',
+    title: 'Python for Beginners',
+    issuer: 'University of Moratuwa (CODL)',
+    date: 'August 2025',
+    logo: 'https://raw.githubusercontent.com/RashmiRathnayaka/My-Certificates/main/certificates/UOM%20python%20certificate.jpg',
+    image: 'https://raw.githubusercontent.com/RashmiRathnayaka/My-Certificates/main/certificates/UOM%20python%20certificate.jpg',
   },
 ];

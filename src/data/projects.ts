@@ -53,7 +53,7 @@ export const projects: Project[] = [
       {
         heading: 'Key features',
         bullets: [
-          'Multi-tenant workspaces — every request only ever sees its own company’s data',
+          'Multi-tenant workspaces: every request only ever sees its own company’s data',
           'Subscription billing through PayHere with free trials and automatic renewals, plus a Super Admin dashboard',
           'Leave types, balances, half-days and holiday-aware working days',
           'Configurable approval routing: manager-only or manager → HR',
@@ -66,7 +66,7 @@ export const projects: Project[] = [
         heading: 'Engineering highlights',
         bullets: [
           'No double-spent leave: pending days are reserved on submission, and database transactions with row locks stop two approvals from using the same balance. CHECK constraints act as a backstop.',
-          'The API is the security boundary — role-based views in the web UI are cosmetic, every permission is enforced on the server.',
+          'The API is the security boundary. Role-based views in the web UI are cosmetic, every permission is enforced on the server.',
           'Auth: httpOnly cookies on web, tokens for mobile, 15-minute access tokens, refresh tokens stored only as hashes, and one generic response for every failed login.',
           'Uploads are validated by their real file content, not their extension.',
           'A background worker closes work days, sends reminders, tracks trial expiry and renewals, and clears old GPS data.',
@@ -121,9 +121,9 @@ export const projects: Project[] = [
         bullets: [
           'Crop growing guides based on Department of Agriculture Sri Lanka data',
           'My Garden tracker with a growth timeline and watering and fertilizer reminders',
-          'Plant problem reporting — add a photo, choose symptoms and send it for analysis',
+          'Plant problem reporting: add a photo, choose symptoms and send it for analysis',
           'AI-powered preliminary advice with next steps and safety precautions',
-          'Expert review — an Agricultural Instructor approves every AI suggestion before it becomes trusted advice',
+          'Expert review: an Agricultural Instructor approves every AI suggestion before it becomes trusted advice',
           'Sinhala and English, with light and dark mode, plus an admin dashboard',
         ],
       },
@@ -140,7 +140,7 @@ export const projects: Project[] = [
       {
         heading: 'Key lesson',
         body:
-          'When AI gives advice that affects people’s crops and income, the design around the model — validation, guardrails and human review — matters as much as the model itself.',
+          'When AI gives advice that affects people’s crops and income, the design around the model (validation, guardrails and human review) matters as much as the model itself.',
       },
     ],
   },
@@ -164,7 +164,7 @@ export const projects: Project[] = [
       {
         heading: 'Overview',
         body:
-          'As a Software Engineer Intern at Sri Lanka Telecom, I contribute to Public Service Management modules using an MVP (Minimum Viable Product) approach — from understanding business requirements to implementing working modules.',
+          'As a Software Engineer Intern at Sri Lanka Telecom, I contribute to Public Service Management modules using an MVP (Minimum Viable Product) approach, from understanding business requirements to implementing working modules.',
       },
       {
         heading: 'My contribution',
@@ -180,7 +180,7 @@ export const projects: Project[] = [
       {
         heading: 'What I’m learning',
         body:
-          'The full software development lifecycle — from initial planning to implementation — while strengthening both technical and collaborative skills.',
+          'The full software development lifecycle, from initial planning to implementation, while strengthening both technical and collaborative skills.',
       },
     ],
   },
@@ -216,7 +216,7 @@ export const projects: Project[] = [
       {
         heading: 'Overview',
         body:
-          'A group project: a full-stack MERN platform that helps users find and request household help — child care, elder care, pet care and kitchen helpers — in one place.',
+          'A group project: a full-stack MERN platform that helps users find and request household help (child care, elder care, pet care and kitchen helpers) in one place.',
       },
       {
         heading: 'My role: booking module',
@@ -278,10 +278,10 @@ export const projects: Project[] = [
   },
   {
     slug: 'portfolio-design',
-    title: 'Portfolio Design',
-    category: 'UI/UX · Figma',
+    title: 'UI Design Practice',
+    category: 'UI/UX · Figma · Practice',
     filters: ['design'],
-    summary: 'A personal portfolio UI designed in Figma with Home, About, Projects, Services and Contact sections.',
+    summary: 'A Figma practice project: a portfolio website layout with Home, About, Projects, Services and Contact frames, used to practise layout, typography and prototyping.',
     tech: ['Figma', 'Prototyping', 'Wireframing'],
     links: [
       {
