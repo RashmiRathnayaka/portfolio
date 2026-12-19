@@ -20,7 +20,7 @@ export const timeline: TimelineItem[] = [
     title: 'BSc (Hons) in Information Technology',
     place: 'Sri Lanka Institute of Information Technology',
     description:
-      'Currently advancing my tech expertise with hands-on projects, aiming to build a career as a full-stack software engineer.',
+      'Hands-on group and individual projects in full-stack web, mobile and cloud computing.',
     kind: 'education',
   },
   {
@@ -28,14 +28,14 @@ export const timeline: TimelineItem[] = [
     title: 'G.C.E (A/L) | Physical Science',
     place: 'Kirindiwela Central College',
     description:
-      'Successfully completed advanced studies in physics and chemistry, demonstrating strong analytical and problem-solving skills.',
+      'Physical Science stream.',
     kind: 'education',
   },
   {
     date: '2018',
     title: 'G.C.E (O/L)',
     place: 'Sangamiththa Balika Vidyalaya',
-    description: 'Achieved full completion of secondary education with focus on core competencies.',
+    description: 'Completed the G.C.E Ordinary Level examination.',
     kind: 'education',
   },
 ];
