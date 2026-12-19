@@ -35,7 +35,7 @@ export const projects: Project[] = [
       'A multi-tenant HR platform companies can subscribe to: leave approval workflows, GPS attendance, sick-leave proofs, PayHere subscription billing and a mobile app for employees.',
     tech: ['TypeScript', 'Node.js', 'Express', 'Prisma', 'PostgreSQL', 'React', 'Vite', 'TanStack Query', 'Tailwind CSS', 'Expo', 'Docker', 'Vitest', 'Playwright'],
     status: 'In progress',
-    links: [{ label: 'GitHub', url: 'https://github.com/RashmiRathnayaka/employee-saas' }],
+    links: [{ label: 'Demo & architecture', url: 'https://github.com/RashmiRathnayaka/employee-saas-showcase' }],
     tree: [
       { prefix: '', name: 'employee-saas/', kind: 'root' },
       { prefix: '├─ ', name: 'apps/api', note: 'Express + Prisma', kind: 'dir' },
