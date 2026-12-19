@@ -150,8 +150,8 @@ export const projects: Project[] = [
     category: 'Internship · SLT',
     filters: ['web'],
     summary:
-      'Internship work at Sri Lanka Telecom: business process analysis, workflow design, Figma prototypes and React.js frontend modules, built with an MVP approach.',
-    tech: ['React.js', 'JavaScript', 'Figma', 'Jira', 'GitHub'],
+      'Internship work at Sri Lanka Telecom: requirements analysis, process flows and Figma prototypes, then the Trade License and Appointment Management modules in React and TypeScript, built with an MVP approach.',
+    tech: ['React', 'TypeScript', 'Vite', 'Tailwind CSS', 'Figma', 'Jira', 'GitHub'],
     links: [],
     tree: [
       { prefix: '', name: 'public-service-mvp/', kind: 'root' },
@@ -164,21 +164,21 @@ export const projects: Project[] = [
       {
         heading: 'Overview',
         body:
-          'As a Software Engineer Intern at Sri Lanka Telecom, I contribute to Public Service Management modules using an MVP (Minimum Viable Product) approach, from understanding business requirements to implementing working modules.',
+          'As a Software Engineer Intern at Sri Lanka Telecom (Jun – Dec 2026), I built Public Service Management modules for a staff portal using an MVP (Minimum Viable Product) approach, owning two modules end to end, from business requirements to working React and TypeScript code.',
       },
       {
         heading: 'My contribution',
         bullets: [
-          'Business process analysis and flow diagram preparation',
-          'System workflow planning and process design',
-          'UI/UX wireframing and prototyping in Figma',
-          'Frontend development with React.js',
-          'Task management in Jira and collaborative development on GitHub',
-          'Continuous improvement through team collaboration and feedback',
+          'Trade License module: the full licence lifecycle, from application intake, officer assignment and field inspections to multi-stage approvals, payments and a printable licence certificate',
+          'Business rules written as pure, tested TypeScript functions: fee and stamp-duty calculation, payment status, configurable approval chains and licence validity tracking',
+          'Role-based actions for 11 officer roles, with every decision recorded in an audit trail',
+          'Appointment Management module: search, filter and page through citizen appointments, update status, reschedule, notify citizens and export to CSV',
+          'Bills & Expenses page for the Finance module',
+          'Business process analysis, process flow diagrams and Figma prototypes before building; work tracked in Jira and delivered through GitHub pull requests',
         ],
       },
       {
-        heading: 'What I’m learning',
+        heading: 'What I learned',
         body:
           'The full software development lifecycle, from initial planning to implementation, while strengthening both technical and collaborative skills.',
       },

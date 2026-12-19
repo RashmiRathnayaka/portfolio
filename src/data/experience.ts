@@ -8,11 +8,11 @@ export type TimelineItem = {
 
 export const timeline: TimelineItem[] = [
   {
-    date: 'Jun 2026 – Present',
+    date: 'Jun 2026 – Dec 2026',
     title: 'Software Engineer Intern',
     place: 'Sri Lanka Telecom (SLT) · Colombo',
     description:
-      'Contributing to Public Service Management modules using an MVP-based approach: analysing business requirements, preparing process flow diagrams, designing UI prototypes in Figma and building frontend modules with React.js, working with the team through Jira and GitHub.',
+      'Built Public Service Management modules with an MVP approach: analysed business requirements, prepared process flow diagrams, designed UI prototypes in Figma and implemented the Trade License and Appointment Management modules in React and TypeScript, working with the team through Jira and GitHub pull requests.',
     kind: 'work',
   },
   {
