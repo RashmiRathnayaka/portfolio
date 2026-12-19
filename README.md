@@ -1,35 +1,35 @@
-# Rashmi Rathnayaka — Portfolio
+# Rashmi Rathnayaka - Portfolio
 
-Personal portfolio of Rashmi Rathnayaka, full-stack developer and Software Engineer Intern at Sri Lanka Telecom.
+Personal portfolio website of Rashmi Rathnayaka, full-stack developer.
 
 **Live:** https://spiffy-macaron-24053d.netlify.app/
 
-## Stack
+## Tech
 
-- React 19 + TypeScript, built with Vite
-- React Router — a case study page for every project (`/projects/:slug`)
-- Framer Motion — subtle, reduced-motion-aware scroll animations
-- Plain CSS with custom properties (no UI framework)
-- Deployed on Netlify (`netlify.toml` sets the build and the SPA fallback)
+- React 19, TypeScript, Vite
+- React Router (a case study page for every project at `/projects/:slug`)
+- Framer Motion for scroll animations
+- Plain CSS with custom properties
+- Hosted on Netlify
 
-## Project structure
+## Structure
 
 ```
 src/
-├─ components/   # Navbar, Hero, About, Skills, Projects, Experience, Contact, Footer
+├─ components/   # page sections and shared components
 ├─ pages/        # Home, CaseStudy, NotFound
-├─ data/         # profile, skills, projects, experience — all site content lives here
-├─ hooks/        # useTheme, useTypewriter
-└─ styles/       # global.css (colour variables + layout)
-public/          # Profile photo, CV, certificates, favicon
+├─ data/         # site content: profile, skills, projects, experience
+├─ hooks/        # useTypewriter
+└─ styles/       # global.css
+public/          # profile photo, CV, certificates, favicon
 ```
 
-To add or edit a project, change `src/data/projects.ts` — the card, filter and case study page are generated from it.
+Projects are listed in `src/data/projects.ts`.
 
 ## Run locally
 
 ```bash
 npm install
-npm run dev      # http://localhost:5173
-npm run build    # type-check + production build into dist/
+npm run dev
+npm run build
 ```
